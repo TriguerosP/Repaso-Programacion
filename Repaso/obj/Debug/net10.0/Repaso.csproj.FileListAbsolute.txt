@@ -1,0 +1,14 @@
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\bin\Debug\net10.0\Repaso.exe
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\bin\Debug\net10.0\Repaso.deps.json
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\bin\Debug\net10.0\Repaso.runtimeconfig.json
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\bin\Debug\net10.0\Repaso.dll
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\bin\Debug\net10.0\Repaso.pdb
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.AssemblyInfoInputs.cache
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.AssemblyInfo.cs
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.csproj.CoreCompileInputs.cache
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.dll
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\refint\Repaso.dll
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.pdb
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\Repaso.genruntimeconfig.cache
+C:\Users\ASUS TUF GAMING\Videos\Repaso\Repaso\obj\Debug\net10.0\ref\Repaso.dll
